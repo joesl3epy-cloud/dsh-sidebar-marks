@@ -1,10 +1,19 @@
 # Session Marks｜会话标记
 
-用收藏保留重要会话，用待回看标记稍后处理的会话。只显示一个必要标记，需要整理时再展开列表。
+在 DeepSeek Harness（DSH）侧栏收藏重要会话，或标记为待回看。每条会话只显示一个标记点。需要整理时，可在跨工作区列表里找回收藏和待回看会话。
 
 **Jolyon · 1.0 · macOS 自用 · 非官方 DSH 插件 · AI 辅助开发**
 
 [下载 1.0](https://github.com/joesl3epy-cloud/dsh-sidebar-marks/releases/tag/v1.0) · [版本记录](./CHANGELOG.md) · [反馈问题](https://github.com/joesl3epy-cloud/dsh-sidebar-marks/issues)
+
+## English overview
+
+Session Marks is an unofficial DeepSeek Harness Desktop plugin for bookmarking important conversations and marking sessions to revisit later. Its separate Favorites and Review Later lists work across workspaces. It can also move eligible sessions to the local trash after a second confirmation. Tested on macOS. Installation requires Node.js 24 or later. Session Manager is optional and its old marks are read-only.
+
+## 其他 DSH 插件
+
+- 在桌宠上处理单次权限请求。 [Pet Approval｜桌宠审批](https://github.com/joesl3epy-cloud/dsh-pet-approval)
+- 隐藏会话侧栏的相对时间戳。 [Hide Time｜隐藏时间](https://github.com/joesl3epy-cloud/dsh-hide-time)
 
 ## 为什么做
 
