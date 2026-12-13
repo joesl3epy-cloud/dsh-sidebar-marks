@@ -6,6 +6,8 @@
 
 [下载 1.0](https://github.com/joesl3epy-cloud/dsh-sidebar-marks/releases/tag/v1.0) · [版本记录](./CHANGELOG.md) · [反馈问题](https://github.com/joesl3epy-cloud/dsh-sidebar-marks/issues)
 
+[Jolyon · Product portfolio](https://github.com/joesl3epy-cloud)
+
 ## English overview
 
 Session Marks is an unofficial DeepSeek Harness Desktop plugin for bookmarking important conversations and marking sessions to revisit later. Its separate Favorites and Review Later lists work across workspaces. It can also move eligible sessions to the local trash after a second confirmation. Tested on macOS. Installation requires Node.js 24 or later. Session Manager is optional and its old marks are read-only.
